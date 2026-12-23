@@ -1,0 +1,122 @@
+{
+  "r1_count": 15,
+  "r1": [
+    {
+      "id": 9,
+      "titre": "Batiment #09",
+      "auteur": "Archives Universitaires",
+      "date_prise": "2025-09-09"
+    },
+    {
+      "id": 8,
+      "titre": "Batiment #08",
+      "auteur": "Fonds Patrimoine",
+      "date_prise": "2024-08-08"
+    },
+    {
+      "id": 7,
+      "titre": "Batiment #07",
+      "auteur": "Phototheque IUT",
+      "date_prise": "2023-07-07"
+    },
+    {
+      "id": 6,
+      "titre": "Batiment #06",
+      "auteur": "Service Communication",
+      "date_prise": "2022-06-06"
+    },
+    {
+      "id": 15,
+      "titre": "Batiment #15",
+      "auteur": "Phototheque IUT",
+      "date_prise": "2022-03-15"
+    }
+  ],
+  "r2": [
+    {
+      "id": 38,
+      "titre": "Espace vert #08",
+      "date_prise": "2018-02-11",
+      "largeur": 1280,
+      "hauteur": 2337,
+      "pixels": 2991360
+    },
+    {
+      "id": 43,
+      "titre": "Espace vert #13",
+      "date_prise": "2023-07-16",
+      "largeur": 1280,
+      "hauteur": 2276,
+      "pixels": 2913280
+    },
+    {
+      "id": 31,
+      "titre": "Espace vert #01",
+      "date_prise": "2020-07-04",
+      "largeur": 960,
+      "hauteur": 1440,
+      "pixels": 1382400
+    },
+    {
+      "id": 33,
+      "titre": "Espace vert #03",
+      "date_prise": "2022-09-06",
+      "largeur": 960,
+      "hauteur": 1440,
+      "pixels": 1382400
+    },
+    {
+      "id": 24,
+      "titre": "Affiche #09",
+      "date_prise": "2022-12-24",
+      "largeur": 960,
+      "hauteur": 1440,
+      "pixels": 1382400
+    }
+  ],
+  "r3": [
+    {
+      "categorie": "affiche",
+      "total": 15
+    },
+    {
+      "categorie": "batiment",
+      "total": 15
+    },
+    {
+      "categorie": "espace_vert",
+      "total": 15
+    },
+    {
+      "categorie": "objet",
+      "total": 15
+    }
+  ],
+  "r4": [
+    {
+      "id": 1,
+      "titre": "Batiment #01",
+      "chemin_relatif": "media/batiment_01.jpg"
+    },
+    {
+      "id": 2,
+      "titre": "Batiment #02",
+      "chemin_relatif": "media/batiment_02.jpg"
+    },
+    {
+      "id": 3,
+      "titre": "Batiment #03",
+      "chemin_relatif": "media/batiment_03.jpg"
+    },
+    {
+      "id": 4,
+      "titre": "Batiment #04",
+      "chemin_relatif": "media/batiment_04.jpg"
+    },
+    {
+      "id": 5,
+      "titre": "Batiment #05",
+      "chemin_relatif": "media/batiment_05.jpg"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "verif_faiss_vs_numpy_q1": {
+    "exact_match_ids": true,
+    "faiss_ids": [
+      33,
+      12,
+      42,
+      43,
+      37
+    ],
+    "numpy_ids": [
+      33,
+      12,
+      42,
+      43,
+      37
+    ]
+  },
+  "precision_at_5": {
+    "details": [
+      {
+        "requete": "Q01",
+        "precision_at_5": 0.2
+      },
+      {
+        "requete": "Q02",
+        "precision_at_5": 0.2
+      },
+      {
+        "requete": "Q03",
+        "precision_at_5": 0.0
+      },
+      {
+        "requete": "Q04",
+        "precision_at_5": 0.0
+      },
+      {
+        "requete": "Q05",
+        "precision_at_5": 0.0
+      },
+      {
+        "requete": "Q06",
+        "precision_at_5": 0.0
+      },
+      {
+        "requete": "Q07",
+        "precision_at_5": 0.2
+      },
+      {
+        "requete": "Q08",
+        "precision_at_5": 0.0
+      }
+    ],
+    "moyenne": 0.07500000000000001
+  },
+  "test_erreur_ingestion": {
+    "admis": 0,
+    "doublons": 0,
+    "refuses": 1,
+    "erreurs": [
+      "Ligne 2: fichier manquant (media/inexistant_999.jpg)"
+    ]
+  }
+}

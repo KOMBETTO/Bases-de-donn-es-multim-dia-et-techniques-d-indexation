@@ -1,0 +1,61 @@
+code_stable,titre,chemin_relatif,date_prise,licence,categorie,auteur,tags
+MED-001,Batiment #01,media/batiment_01.jpg,2017-01-01,CC BY 4.0,batiment,Archives Universitaires,architecture|campus|facade
+MED-002,Batiment #02,media/batiment_02.jpg,2018-02-02,CC BY 4.0,batiment,Service Communication,architecture|campus|facade
+MED-003,Batiment #03,media/batiment_03.jpg,2019-03-03,CC BY 4.0,batiment,Phototheque IUT,architecture|campus|facade
+MED-004,Batiment #04,media/batiment_04.jpg,2020-04-04,CC BY 4.0,batiment,Fonds Patrimoine,architecture|campus|facade
+MED-005,Batiment #05,media/batiment_05.jpg,2021-05-05,CC BY 4.0,batiment,Archives Universitaires,architecture|campus|facade
+MED-006,Batiment #06,media/batiment_06.jpg,2022-06-06,CC BY 4.0,batiment,Service Communication,architecture|campus|facade
+MED-007,Batiment #07,media/batiment_07.jpg,2023-07-07,CC BY 4.0,batiment,Phototheque IUT,architecture|campus|facade
+MED-008,Batiment #08,media/batiment_08.jpg,2024-08-08,CC BY 4.0,batiment,Fonds Patrimoine,architecture|campus|facade
+MED-009,Batiment #09,media/batiment_09.jpg,2025-09-09,CC BY 4.0,batiment,Archives Universitaires,architecture|campus|facade
+MED-010,Batiment #10,media/batiment_10.jpg,2017-10-10,CC BY 4.0,batiment,Service Communication,architecture|campus|facade
+MED-011,Batiment #11,media/batiment_11.jpg,2018-11-11,CC BY 4.0,batiment,Phototheque IUT,architecture|campus|facade
+MED-012,Batiment #12,media/batiment_12.jpg,2019-12-12,CC BY 4.0,batiment,Fonds Patrimoine,architecture|campus|facade
+MED-013,Batiment #13,media/batiment_13.jpg,2020-01-13,CC BY 4.0,batiment,Archives Universitaires,architecture|campus|facade
+MED-014,Batiment #14,media/batiment_14.jpg,2021-02-14,CC BY 4.0,batiment,Service Communication,architecture|campus|facade
+MED-015,Batiment #15,media/batiment_15.jpg,2022-03-15,CC BY 4.0,batiment,Phototheque IUT,architecture|campus|facade
+MED-016,Affiche #01,media/affiche_01.jpg,2023-04-16,CC BY 4.0,affiche,Fonds Patrimoine,archive|evenement|affiche
+MED-017,Affiche #02,media/affiche_02.jpg,2024-05-17,CC BY 4.0,affiche,Archives Universitaires,archive|evenement|affiche
+MED-018,Affiche #03,media/affiche_03.jpg,2025-06-18,CC BY 4.0,affiche,Service Communication,archive|evenement|affiche
+MED-019,Affiche #04,media/affiche_04.jpg,2017-07-19,CC BY 4.0,affiche,Phototheque IUT,archive|evenement|affiche
+MED-020,Affiche #05,media/affiche_05.jpg,2018-08-20,CC BY 4.0,affiche,Fonds Patrimoine,archive|evenement|affiche
+MED-021,Affiche #06,media/affiche_06.jpg,2019-09-21,CC BY 4.0,affiche,Archives Universitaires,archive|evenement|affiche
+MED-022,Affiche #07,media/affiche_07.jpg,2020-10-22,CC BY 4.0,affiche,Service Communication,archive|evenement|affiche
+MED-023,Affiche #08,media/affiche_08.jpg,2021-11-23,CC BY 4.0,affiche,Phototheque IUT,archive|evenement|affiche
+MED-024,Affiche #09,media/affiche_09.jpg,2022-12-24,CC BY 4.0,affiche,Fonds Patrimoine,archive|evenement|affiche
+MED-025,Affiche #10,media/affiche_10.jpg,2023-01-25,CC BY 4.0,affiche,Archives Universitaires,archive|evenement|affiche
+MED-026,Affiche #11,media/affiche_11.jpg,2024-02-26,CC BY 4.0,affiche,Service Communication,archive|evenement|affiche
+MED-027,Affiche #12,media/affiche_12.jpg,2025-03-27,CC BY 4.0,affiche,Phototheque IUT,archive|evenement|affiche
+MED-028,Affiche #13,media/affiche_13.jpg,2017-04-01,CC BY 4.0,affiche,Fonds Patrimoine,archive|evenement|affiche
+MED-029,Affiche #14,media/affiche_14.jpg,2018-05-02,CC BY 4.0,affiche,Archives Universitaires,archive|evenement|affiche
+MED-030,Affiche #15,media/affiche_15.jpg,2019-06-03,CC BY 4.0,affiche,Service Communication,archive|evenement|affiche
+MED-031,Espace vert #01,media/espace_vert_01.jpg,2020-07-04,CC BY 4.0,espace_vert,Phototheque IUT,jardin|nature|campus
+MED-032,Espace vert #02,media/espace_vert_02.jpg,2021-08-05,CC BY 4.0,espace_vert,Fonds Patrimoine,jardin|nature|campus
+MED-033,Espace vert #03,media/espace_vert_03.jpg,2022-09-06,CC BY 4.0,espace_vert,Archives Universitaires,jardin|nature|campus
+MED-034,Espace vert #04,media/espace_vert_04.jpg,2023-10-07,CC BY 4.0,espace_vert,Service Communication,jardin|nature|campus
+MED-035,Espace vert #05,media/espace_vert_05.jpg,2024-11-08,CC BY 4.0,espace_vert,Phototheque IUT,jardin|nature|campus
+MED-036,Espace vert #06,media/espace_vert_06.jpg,2025-12-09,CC BY 4.0,espace_vert,Fonds Patrimoine,jardin|nature|campus
+MED-037,Espace vert #07,media/espace_vert_07.jpg,2017-01-10,CC BY 4.0,espace_vert,Archives Universitaires,jardin|nature|campus
+MED-038,Espace vert #08,media/espace_vert_08.jpg,2018-02-11,CC BY 4.0,espace_vert,Service Communication,jardin|nature|campus
+MED-039,Espace vert #09,media/espace_vert_09.jpg,2019-03-12,CC BY 4.0,espace_vert,Phototheque IUT,jardin|nature|campus
+MED-040,Espace vert #10,media/espace_vert_10.jpg,2020-04-13,CC BY 4.0,espace_vert,Fonds Patrimoine,jardin|nature|campus
+MED-041,Espace vert #11,media/espace_vert_11.jpg,2021-05-14,CC BY 4.0,espace_vert,Archives Universitaires,jardin|nature|campus
+MED-042,Espace vert #12,media/espace_vert_12.jpg,2022-06-15,CC BY 4.0,espace_vert,Service Communication,jardin|nature|campus
+MED-043,Espace vert #13,media/espace_vert_13.jpg,2023-07-16,CC BY 4.0,espace_vert,Phototheque IUT,jardin|nature|campus
+MED-044,Espace vert #14,media/espace_vert_14.jpg,2024-08-17,CC BY 4.0,espace_vert,Fonds Patrimoine,jardin|nature|campus
+MED-045,Espace vert #15,media/espace_vert_15.jpg,2025-09-18,CC BY 4.0,espace_vert,Archives Universitaires,jardin|nature|campus
+MED-046,Objet #01,media/objet_01.jpg,2017-10-19,CC BY 4.0,objet,Service Communication,patrimoine|exposition|collection
+MED-047,Objet #02,media/objet_02.jpg,2018-11-20,CC BY 4.0,objet,Phototheque IUT,patrimoine|exposition|collection
+MED-048,Objet #03,media/objet_03.jpg,2019-12-21,CC BY 4.0,objet,Fonds Patrimoine,patrimoine|exposition|collection
+MED-049,Objet #04,media/objet_04.jpg,2020-01-22,CC BY 4.0,objet,Archives Universitaires,patrimoine|exposition|collection
+MED-050,Objet #05,media/objet_05.jpg,2021-02-23,CC BY 4.0,objet,Service Communication,patrimoine|exposition|collection
+MED-051,Objet #06,media/objet_06.jpg,2022-03-24,CC BY 4.0,objet,Phototheque IUT,patrimoine|exposition|collection
+MED-052,Objet #07,media/objet_07.jpg,2023-04-25,CC BY 4.0,objet,Fonds Patrimoine,patrimoine|exposition|collection
+MED-053,Objet #08,media/objet_08.jpg,2024-05-26,CC BY 4.0,objet,Archives Universitaires,patrimoine|exposition|collection
+MED-054,Objet #09,media/objet_09.jpg,2025-06-27,CC BY 4.0,objet,Service Communication,patrimoine|exposition|collection
+MED-055,Objet #10,media/objet_10.jpg,2017-07-01,CC BY 4.0,objet,Phototheque IUT,patrimoine|exposition|collection
+MED-056,Objet #11,media/objet_11.png,2018-08-02,CC BY 4.0,objet,Fonds Patrimoine,patrimoine|exposition|collection
+MED-057,Objet #12,media/objet_12.png,2019-09-03,CC BY 4.0,objet,Archives Universitaires,patrimoine|exposition|collection
+MED-058,Objet #13,media/objet_13.jpg,2020-10-04,CC BY 4.0,objet,Service Communication,patrimoine|exposition|collection
+MED-059,Objet #14,media/objet_14.jpg,2021-11-05,CC BY 4.0,objet,Phototheque IUT,patrimoine|exposition|collection
+MED-060,Objet #15,media/objet_15.jpg,2022-12-06,CC BY 4.0,objet,Fonds Patrimoine,patrimoine|exposition|collection

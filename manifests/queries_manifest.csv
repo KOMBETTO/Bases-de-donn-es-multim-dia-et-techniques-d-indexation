@@ -1,0 +1,9 @@
+id_requete,chemin_relatif,categorie_attendue,description
+Q01,media/queries/q_01_batiment.jpg,batiment,Requete batiment #1
+Q02,media/queries/q_02_batiment.jpg,batiment,Requete batiment #2
+Q03,media/queries/q_03_affiche.jpg,affiche,Requete affiche #1
+Q04,media/queries/q_04_affiche.jpg,affiche,Requete affiche #2
+Q05,media/queries/q_05_espace_vert.png,espace_vert,Requete espace_vert #1
+Q06,media/queries/q_06_espace_vert.jpg,espace_vert,Requete espace_vert #2
+Q07,media/queries/q_07_objet.jpg,objet,Requete objet #1
+Q08,media/queries/q_08_objet.jpg,objet,Requete objet #2

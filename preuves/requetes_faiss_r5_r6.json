@@ -1,0 +1,71 @@
+{
+  "r5": [
+    {
+      "id": 33,
+      "titre": "Espace vert #03",
+      "chemin_relatif": "media/espace_vert_03.jpg",
+      "distance_l2": 0.15707379579544067
+    },
+    {
+      "id": 12,
+      "titre": "Batiment #12",
+      "chemin_relatif": "media/batiment_12.jpg",
+      "distance_l2": 0.2417088747024536
+    },
+    {
+      "id": 42,
+      "titre": "Espace vert #12",
+      "chemin_relatif": "media/espace_vert_12.jpg",
+      "distance_l2": 0.24739663302898407
+    },
+    {
+      "id": 43,
+      "titre": "Espace vert #13",
+      "chemin_relatif": "media/espace_vert_13.jpg",
+      "distance_l2": 0.27277493476867676
+    },
+    {
+      "id": 37,
+      "titre": "Espace vert #07",
+      "chemin_relatif": "media/espace_vert_07.jpg",
+      "distance_l2": 0.28418606519699097
+    }
+  ],
+  "r6": [
+    {
+      "id": 12,
+      "titre": "Batiment #12",
+      "chemin_relatif": "media/batiment_12.jpg",
+      "date_prise": "2019-12-12",
+      "distance_l2": 0.2417088747024536
+    },
+    {
+      "id": 2,
+      "titre": "Batiment #02",
+      "chemin_relatif": "media/batiment_02.jpg",
+      "date_prise": "2018-02-02",
+      "distance_l2": 0.33439329266548157
+    },
+    {
+      "id": 14,
+      "titre": "Batiment #14",
+      "chemin_relatif": "media/batiment_14.jpg",
+      "date_prise": "2021-02-14",
+      "distance_l2": 0.35030555725097656
+    },
+    {
+      "id": 11,
+      "titre": "Batiment #11",
+      "chemin_relatif": "media/batiment_11.jpg",
+      "date_prise": "2018-11-11",
+      "distance_l2": 0.36424922943115234
+    },
+    {
+      "id": 9,
+      "titre": "Batiment #09",
+      "chemin_relatif": "media/batiment_09.jpg",
+      "date_prise": "2025-09-09",
+      "distance_l2": 0.39281541109085083
+    }
+  ]
+}
